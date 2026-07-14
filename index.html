@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sujal Jadhav</title>
+<style>
+body{
+background:#111;
+color:white;
+font-family:Arial;
+text-align:center;
+margin-top:40px;
+}
+img{
+width:220px;
+height:220px;
+border-radius:50%;
+border:4px solid #00ffff;
+object-fit:cover;
+}
+button{
+margin-top:20px;
+padding:15px 30px;
+font-size:18px;
+background:#00bfff;
+color:white;
+border:none;
+border-radius:10px;
+}
+</style>
+</head>
+<body>
+
+<h1>Sujal Jadhav</h1>
+
+<img src="photo.jpg">
+
+<br><br>
+
+<button onclick="playSong()">▶️ Play Music</button>
+
+<audio id="music">
+<source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function playSong(){
+document.getElementById("music").play();
+}
+</script>
+
+</body>
+</html>
